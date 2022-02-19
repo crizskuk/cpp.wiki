@@ -1,5 +1,5 @@
-# Welcome to the cpp wiki!
+# Programando in c++
 
 
-![MinaTwiceGIF](https://user-images.githubusercontent.com/98377008/154785086-fda76fac-80db-46ec-85ae-e9795aefc677.gif)
+![MinaTwiceTwiceMinaGIF](https://user-images.githubusercontent.com/98377008/154785169-55b38f5f-f4a2-4368-980d-465b78cdde5a.gif)
 
